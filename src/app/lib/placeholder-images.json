@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-security",
+      "description": "Abstract security network background",
+      "imageUrl": "https://picsum.photos/seed/secure77/1200/400",
+      "imageHint": "security network"
+    },
+    {
+      "id": "data-analysis",
+      "description": "Data visualization abstract",
+      "imageUrl": "https://picsum.photos/seed/data42/600/400",
+      "imageHint": "data analysis"
+    },
+    {
+      "id": "fraud-prevention",
+      "description": "Secure transaction shield icon",
+      "imageUrl": "https://picsum.photos/seed/shield99/400/300",
+      "imageHint": "cyber security"
+    },
+    {
+      "id": "ai-brain",
+      "description": "AI and machine learning concept",
+      "imageUrl": "https://picsum.photos/seed/ai99/800/600",
+      "imageHint": "artificial intelligence"
+    }
+  ]
+}
