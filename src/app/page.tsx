@@ -9,10 +9,10 @@ import { PredictionForm } from "@/components/dashboard/PredictionForm"
 import { MetricsDashboard } from "@/components/dashboard/MetricsDashboard"
 import { DatasetPreview } from "@/components/dashboard/DatasetPreview"
 import { TransactionLog } from "@/components/dashboard/TransactionLog"
-import { 
-  ShieldCheck, 
-  Activity, 
-  Layers, 
+import {
+  ShieldCheck,
+  Activity,
+  Layers,
   ShieldAlert,
   ArrowRight,
   Target,
@@ -62,10 +62,10 @@ export default function Home() {
               <>
                 {/* Clean Hero Section */}
                 <section className="relative h-[550px] w-full rounded-[2.5rem] overflow-hidden shadow-2xl">
-                  <Image 
-                    src={heroImage?.imageUrl || "https://picsum.photos/seed/secure/1200/500"} 
-                    alt="Security Dashboard" 
-                    fill 
+                  <Image
+                    src={heroImage?.imageUrl || "https://picsum.photos/seed/secure/1200/500"}
+                    alt="Security Dashboard"
+                    fill
                     className="object-cover brightness-[0.3]"
                     data-ai-hint="cyber security"
                   />
@@ -77,7 +77,7 @@ export default function Home() {
                       Stop Fraud <span className="text-accent">Before</span> It Happens.
                     </h2>
                     <p className="text-xl text-white/70 font-medium leading-relaxed mb-10 max-w-2xl">
-                      FraudGuard AI is an advanced machine learning engine designed to identify anomalous credit card transactions with over 99.9% accuracy. 
+                      FraudGuard AI is an advanced machine learning engine designed to identify anomalous credit card transactions with over 99.9% accuracy.
                     </p>
                     <div className="flex gap-4">
                       <Button className="bg-accent hover:bg-accent/90 text-white rounded-full px-10 h-14 text-base font-bold shadow-lg shadow-accent/20" onClick={() => setCurrentView('performance')}>
@@ -102,20 +102,19 @@ export default function Home() {
                     </p>
                     <div className="grid grid-cols-2 gap-4 pt-4">
                       <div className="p-4 bg-slate-50 rounded-2xl border border-slate-100">
-                        <p className="text-2xl font-black text-primary">85k+</p>
+                        <p className="text-2xl font-black text-primary">Detect</p>
                         <p className="text-xs font-bold text-muted-foreground uppercase">Records Tested</p>
                       </div>
                       <div className="p-4 bg-slate-50 rounded-2xl border border-slate-100">
-                        <p className="text-2xl font-black text-accent">0.1s</p>
-                        <p className="text-xs font-bold text-muted-foreground uppercase">Inference Time</p>
+
                       </div>
                     </div>
                   </div>
                   <div className="relative h-[400px] rounded-[3rem] overflow-hidden shadow-xl border border-slate-100">
-                    <Image 
-                      src={aiImage?.imageUrl || "https://picsum.photos/seed/ai/800/600"} 
-                      alt="AI Brain" 
-                      fill 
+                    <Image
+                      src={aiImage?.imageUrl || "https://picsum.photos/seed/ai/800/600"}
+                      alt="AI Brain"
+                      fill
                       className="object-cover"
                       data-ai-hint="artificial intelligence"
                     />
@@ -211,7 +210,7 @@ export default function Home() {
               </section>
             )}
           </main>
-          
+
           <footer className="mt-32 py-20 px-8 border-t bg-slate-50">
             <div className="container mx-auto text-center space-y-8">
               <div className="flex items-center justify-center gap-3">
